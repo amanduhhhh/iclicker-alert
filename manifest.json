@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "iClicker Alert",
+  "version": "1.0",
+  "description": "Flashes red and plays a sound when a new iClicker question loads.",
+  "content_scripts": [
+    {
+      "matches": ["https://student.iclicker.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
