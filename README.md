@@ -2,6 +2,7 @@
 
 Turns the page red and plays a repeating alarm when a new iClicker question
 loads, so you notice it from another tab.
+- um also usage note, it also randomly autopicks an option, which immediately stops the alarm, so turn your volume UP because it doesn't actually repeat for that long. if this bugs you, fork it yourself <3
 
 ## Install
 
